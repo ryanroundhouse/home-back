@@ -1,0 +1,22 @@
+{
+  "name": "rg-chat-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket backend for a vanilla site chatroom",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "ws": "^8.18.0"
+  }
+}
